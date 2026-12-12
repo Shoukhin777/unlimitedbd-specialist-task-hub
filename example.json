@@ -1,0 +1,35 @@
+{
+  "workers": [
+    {
+      "id": "worker-a",
+      "capabilities": [
+        "ocr"
+      ]
+    },
+    {
+      "id": "worker-b",
+      "capabilities": [
+        "summary"
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "action": "enqueue",
+      "id": "task-a",
+      "capability": "ocr",
+      "payload_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "action": "claim",
+      "worker": "worker-a"
+    },
+    {
+      "action": "finish",
+      "id": "task-a",
+      "worker": "worker-a",
+      "receipt": 1,
+      "result_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  ]
+}

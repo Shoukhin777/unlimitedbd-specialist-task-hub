@@ -1,0 +1,18 @@
+# UnlimitedBD Specialist Task Hub
+
+> Store typed specialist task requests and atomically claim compatible tasks for declared workers, recording result digests and preventing stale completion.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Local database, workers with allowed capabilities and enqueue/claim/finish operations.
+
+Outputs: Persistent queue and claim receipts with exact completion ownership.
+
+Limits: Single local database, no remote authentication, worker process launch, arbitrary commands or automatic retries. Completion digest is caller evidence, not independent result verification.
